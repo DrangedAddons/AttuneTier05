@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.1
+
+- Shorter description. Nothing changes in game.
+
 ## 0.2.0
 
 First release. Needs the Attune addon.

@@ -2,7 +2,7 @@
 ## Title: Attune: Tier 0.5
 ## Notes: Adds the Tier 0 to Tier 0.5 (Dungeon Set 2) quest chains to Attune, one chain per armor piece.
 ## Author: Dranged
-## Version: 0.2.0
+## Version: 0.2.1
 ## Dependencies: Attune
 ## OptionalDeps: Auctionator
 ## X-DrangedAddons-Games: _forever_
