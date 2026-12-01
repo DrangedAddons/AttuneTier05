@@ -12,3 +12,17 @@ Requires Attune.
 - Item tooltips that tell you how to get the item: where it drops, how it binds, and its auction house price if you use Auctionator.
 
 Works for every class on both factions.
+
+## Screenshots
+
+The set overview:
+
+![The Tier 0.5 set overview](screenshots/1-overview.jpg)
+
+One piece's tree:
+
+![The tree for the helm](screenshots/2-helm.jpg)
+
+An item tooltip:
+
+![An item tooltip with a How to get it block](screenshots/3-tooltip.jpg)
