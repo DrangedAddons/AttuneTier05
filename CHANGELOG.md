@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.2.2
+
+- Screenshots added. Nothing changes in game.
+
 ## 0.2.1
 
 - Shorter description. Nothing changes in game.
