@@ -1,0 +1,1410 @@
+{
+"item": {
+"21928": {
+"name": "Winterspring Blood Sample",
+"icon": "spell_shadow_lifedrain",
+"quality": 1
+},
+"22381": {
+"name": "Silithus Venom Sample",
+"icon": "inv_misc_slime_01",
+"quality": 1
+},
+"16006": {
+"name": "Delicate Arcanite Converter",
+"icon": "inv_gizmo_07",
+"quality": 1
+},
+"16203": {
+"name": "Greater Eternal Essence",
+"icon": "inv_enchant_essenceeternallarge",
+"quality": 2
+},
+"13423": {
+"name": "Stonescale Oil",
+"icon": "inv_potion_68",
+"quality": 1
+},
+"22338": {
+"name": "Volcanic Ash",
+"icon": "inv_misc_dust_02",
+"quality": 1
+},
+"21937": {
+"name": "Scorched Ectoplasm",
+"icon": "inv_potion_33",
+"quality": 1
+},
+"21936": {
+"name": "Frozen Ectoplasm",
+"icon": "inv_potion_20",
+"quality": 1
+},
+"21935": {
+"name": "Stable Ectoplasm",
+"icon": "inv_potion_29",
+"quality": 1
+},
+"21938": {
+"name": "Magma Core",
+"icon": "inv_misc_gem_bloodstone_02",
+"quality": 1
+},
+"21939": {
+"name": "Fel Elemental Rod",
+"icon": "inv_staff_18",
+"quality": 1
+},
+"11371": {
+"name": "Dark Iron Bar",
+"icon": "inv_ingot_mithril",
+"quality": 1
+},
+"12810": {
+"name": "Enchanted Leather",
+"icon": "inv_misc_rune_05",
+"quality": 1
+},
+"14342": {
+"name": "Mooncloth",
+"icon": "inv_fabric_moonrag_01",
+"quality": 1
+},
+"15407": {
+"name": "Cured Rugged Hide",
+"icon": "inv_misc_pelt_bear_03",
+"quality": 1
+},
+"21982": {
+"name": "Ogre Warbeads",
+"icon": "inv_jewelry_necklace_19",
+"quality": 1
+},
+"22224": {
+"name": "Jeering Spectre's Essence",
+"icon": "inv_poison_mindnumbing",
+"quality": 1
+},
+"14344": {
+"name": "Large Brilliant Shard",
+"icon": "inv_enchant_shardbrilliantlarge",
+"quality": 3
+},
+"20520": {
+"name": "Dark Rune",
+"icon": "spell_shadow_sealofkings",
+"quality": 2
+},
+"22047": {
+"name": "Top Piece of Lord Valthalak's Amulet",
+"icon": "inv_jewelry_necklace_28",
+"quality": 1
+},
+"21987": {
+"name": "Incendicite of Incendius",
+"icon": "inv_ore_thorium_01",
+"quality": 1
+},
+"21988": {
+"name": "Ember of Emberseer",
+"icon": "inv_ammo_firetar",
+"quality": 1
+},
+"279415": {
+"name": "Ash of Asharell",
+"icon": "inv_misc_ashenpigment",
+"quality": 1
+},
+"22014": {
+"name": "Hallowed Brazier",
+"icon": "inv_misc_enggizmos_21",
+"quality": 1
+},
+"22227": {
+"name": "Starbreeze Village Relic",
+"icon": "trade_engraving",
+"quality": 1
+},
+"22226": {
+"name": "Druidical Remains",
+"icon": "inv_misc_bone_02",
+"quality": 1
+},
+"22229": {
+"name": "Soul Ashes of the Banished",
+"icon": "inv_misc_dust_03",
+"quality": 1
+},
+"22228": {
+"name": "Brilliant Sword of Zealotry",
+"icon": "inv_sword_01",
+"quality": 1
+},
+"21984": {
+"name": "Left Piece of Lord Valthalak's Amulet",
+"icon": "inv_jewelry_necklace_30",
+"quality": 1
+},
+"22046": {
+"name": "Right Piece of Lord Valthalak's Amulet",
+"icon": "inv_jewelry_necklace_29",
+"quality": 1
+},
+"22094": {
+"name": "Bloodkelp",
+"icon": "inv_misc_herb_11a",
+"quality": 1
+},
+"13512": {
+"name": "Flask of Supreme Power",
+"icon": "inv_potion_41",
+"quality": 1
+},
+"22138": {
+"name": "Blackrock Bracer",
+"icon": "inv_bracer_15",
+"quality": 1
+},
+"22115": {
+"name": "Extra-Dimensional Ghost Revealer",
+"icon": "inv_misc_enggizmos_20",
+"quality": 1
+},
+"22056": {
+"name": "Brazier of Beckoning",
+"icon": "inv_misc_enggizmos_24",
+"quality": 1
+},
+"22048": {
+"name": "Lord Valthalak's Amulet",
+"icon": "inv_jewelry_necklace_27",
+"quality": 1
+},
+"22057": {
+"name": "Brazier of Invocation",
+"icon": "inv_misc_enggizmos_23",
+"quality": 1
+},
+"9061": {
+"name": "Goblin Rocket Fuel",
+"icon": "inv_cask_02",
+"quality": 1
+},
+"21946": {
+"name": "Ectoplasmic Distiller",
+"icon": "inv_misc_enggizmos_essencedistiller",
+"quality": 1
+},
+"21986": {
+"name": "Banner of Provocation",
+"icon": "inv_brd_banner",
+"quality": 1
+},
+"21983": {
+"name": "Incomplete Banner of Provocation",
+"icon": "inv_brd_banner",
+"quality": 1
+},
+"22049": {
+"name": "Brazier of Beckoning",
+"icon": "inv_misc_enggizmos_24",
+"quality": 1
+},
+"22050": {
+"name": "Brazier of Beckoning",
+"icon": "inv_misc_enggizmos_24",
+"quality": 1
+},
+"22051": {
+"name": "Brazier of Beckoning",
+"icon": "inv_misc_enggizmos_24",
+"quality": 1
+},
+"22052": {
+"name": "Brazier of Beckoning",
+"icon": "inv_misc_enggizmos_24",
+"quality": 1
+},
+"22137": {
+"name": "Ysida's Satchel",
+"icon": "inv_misc_bag_20",
+"quality": 1
+},
+"16680": {
+"name": "Beaststalker's Belt",
+"icon": "inv_belt_28",
+"quality": 3
+},
+"16681": {
+"name": "Beaststalker's Bindings",
+"icon": "inv_bracer_17",
+"quality": 3
+},
+"16676": {
+"name": "Beaststalker's Gloves",
+"icon": "inv_gauntlets_10",
+"quality": 3
+},
+"16675": {
+"name": "Beaststalker's Boots",
+"icon": "inv_boots_plate_07",
+"quality": 3
+},
+"16679": {
+"name": "Beaststalker's Mantle",
+"icon": "inv_shoulder_10",
+"quality": 3
+},
+"16677": {
+"name": "Beaststalker's Cap",
+"icon": "inv_helmet_24",
+"quality": 3
+},
+"16674": {
+"name": "Beaststalker's Tunic",
+"icon": "inv_chest_chain_03",
+"quality": 3
+},
+"16678": {
+"name": "Beaststalker's Pants",
+"icon": "inv_pants_03",
+"quality": 3
+},
+"16685": {
+"name": "Magister's Belt",
+"icon": "inv_belt_08",
+"quality": 3
+},
+"16683": {
+"name": "Magister's Bindings",
+"icon": "inv_jewelry_ring_23",
+"quality": 3
+},
+"16684": {
+"name": "Magister's Gloves",
+"icon": "inv_gauntlets_17",
+"quality": 3
+},
+"16682": {
+"name": "Magister's Boots",
+"icon": "inv_boots_02",
+"quality": 3
+},
+"16689": {
+"name": "Magister's Mantle",
+"icon": "inv_shoulder_23",
+"quality": 3
+},
+"16686": {
+"name": "Magister's Crown",
+"icon": "inv_crown_02",
+"quality": 3
+},
+"16688": {
+"name": "Magister's Robes",
+"icon": "inv_chest_cloth_25",
+"quality": 3
+},
+"16687": {
+"name": "Magister's Leggings",
+"icon": "inv_pants_06",
+"quality": 3
+},
+"16716": {
+"name": "Wildheart Belt",
+"icon": "inv_belt_15",
+"quality": 3
+},
+"16714": {
+"name": "Wildheart Bracers",
+"icon": "inv_bracer_09",
+"quality": 3
+},
+"16717": {
+"name": "Wildheart Gloves",
+"icon": "inv_gauntlets_17",
+"quality": 3
+},
+"16715": {
+"name": "Wildheart Boots",
+"icon": "inv_boots_08",
+"quality": 3
+},
+"16718": {
+"name": "Wildheart Spaulders",
+"icon": "inv_shoulder_01",
+"quality": 3
+},
+"16720": {
+"name": "Wildheart Cowl",
+"icon": "inv_helmet_27",
+"quality": 3
+},
+"16706": {
+"name": "Wildheart Vest",
+"icon": "inv_chest_plate06",
+"quality": 3
+},
+"16719": {
+"name": "Wildheart Kilt",
+"icon": "inv_pants_08",
+"quality": 3
+},
+"16736": {
+"name": "Belt of Valor",
+"icon": "inv_belt_34",
+"quality": 3
+},
+"16735": {
+"name": "Bracers of Valor",
+"icon": "inv_bracer_18",
+"quality": 3
+},
+"16737": {
+"name": "Gauntlets of Valor",
+"icon": "inv_gauntlets_26",
+"quality": 3
+},
+"16734": {
+"name": "Boots of Valor",
+"icon": "inv_boots_plate_03",
+"quality": 3
+},
+"16733": {
+"name": "Spaulders of Valor",
+"icon": "inv_shoulder_30",
+"quality": 3
+},
+"16731": {
+"name": "Helm of Valor",
+"icon": "inv_helmet_02",
+"quality": 3
+},
+"16730": {
+"name": "Breastplate of Valor",
+"icon": "inv_chest_plate03",
+"quality": 3
+},
+"16732": {
+"name": "Legplates of Valor",
+"icon": "inv_pants_04",
+"quality": 3
+},
+"16696": {
+"name": "Devout Belt",
+"icon": "inv_belt_10",
+"quality": 3
+},
+"16697": {
+"name": "Devout Bracers",
+"icon": "inv_belt_31",
+"quality": 3
+},
+"16692": {
+"name": "Devout Gloves",
+"icon": "inv_gauntlets_14",
+"quality": 3
+},
+"16691": {
+"name": "Devout Sandals",
+"icon": "inv_boots_05",
+"quality": 3
+},
+"16695": {
+"name": "Devout Mantle",
+"icon": "inv_shoulder_02",
+"quality": 3
+},
+"16693": {
+"name": "Devout Crown",
+"icon": "inv_crown_01",
+"quality": 3
+},
+"16690": {
+"name": "Devout Robe",
+"icon": "inv_chest_cloth_11",
+"quality": 3
+},
+"16694": {
+"name": "Devout Skirt",
+"icon": "inv_pants_08",
+"quality": 3
+},
+"16702": {
+"name": "Dreadmist Belt",
+"icon": "inv_belt_12",
+"quality": 3
+},
+"16703": {
+"name": "Dreadmist Bracers",
+"icon": "inv_bracer_13",
+"quality": 3
+},
+"16705": {
+"name": "Dreadmist Wraps",
+"icon": "inv_gauntlets_32",
+"quality": 3
+},
+"16704": {
+"name": "Dreadmist Sandals",
+"icon": "inv_boots_05",
+"quality": 3
+},
+"16701": {
+"name": "Dreadmist Mantle",
+"icon": "inv_misc_bone_taurenskull_01",
+"quality": 3
+},
+"16698": {
+"name": "Dreadmist Mask",
+"icon": "inv_helmet_29",
+"quality": 3
+},
+"16700": {
+"name": "Dreadmist Robe",
+"icon": "inv_chest_cloth_49",
+"quality": 3
+},
+"16699": {
+"name": "Dreadmist Leggings",
+"icon": "inv_pants_08",
+"quality": 3
+},
+"16723": {
+"name": "Lightforge Belt",
+"icon": "inv_belt_11",
+"quality": 3
+},
+"16722": {
+"name": "Lightforge Bracers",
+"icon": "inv_bracer_14",
+"quality": 3
+},
+"16724": {
+"name": "Lightforge Gauntlets",
+"icon": "inv_gauntlets_19",
+"quality": 3
+},
+"16725": {
+"name": "Lightforge Boots",
+"icon": "inv_boots_plate_03",
+"quality": 3
+},
+"16729": {
+"name": "Lightforge Spaulders",
+"icon": "inv_shoulder_10",
+"quality": 3
+},
+"16727": {
+"name": "Lightforge Helm",
+"icon": "inv_helmet_08",
+"quality": 3
+},
+"16726": {
+"name": "Lightforge Breastplate",
+"icon": "inv_chest_plate03",
+"quality": 3
+},
+"16728": {
+"name": "Lightforge Legplates",
+"icon": "inv_pants_04",
+"quality": 3
+},
+"16713": {
+"name": "Shadowcraft Belt",
+"icon": "inv_belt_03",
+"quality": 3
+},
+"16710": {
+"name": "Shadowcraft Bracers",
+"icon": "inv_bracer_07",
+"quality": 3
+},
+"16712": {
+"name": "Shadowcraft Gloves",
+"icon": "inv_gauntlets_24",
+"quality": 3
+},
+"16711": {
+"name": "Shadowcraft Boots",
+"icon": "inv_boots_08",
+"quality": 3
+},
+"16708": {
+"name": "Shadowcraft Spaulders",
+"icon": "inv_shoulder_07",
+"quality": 3
+},
+"16707": {
+"name": "Shadowcraft Cap",
+"icon": "inv_helmet_41",
+"quality": 3
+},
+"16721": {
+"name": "Shadowcraft Tunic",
+"icon": "inv_chest_leather_07",
+"quality": 3
+},
+"16709": {
+"name": "Shadowcraft Pants",
+"icon": "inv_pants_02",
+"quality": 3
+},
+"16673": {
+"name": "Cord of Elements",
+"icon": "inv_belt_16",
+"quality": 3
+},
+"16671": {
+"name": "Bindings of Elements",
+"icon": "inv_bracer_02",
+"quality": 3
+},
+"16672": {
+"name": "Gauntlets of Elements",
+"icon": "inv_gauntlets_11",
+"quality": 3
+},
+"16670": {
+"name": "Boots of Elements",
+"icon": "inv_boots_wolf",
+"quality": 3
+},
+"16669": {
+"name": "Pauldrons of Elements",
+"icon": "inv_shoulder_29",
+"quality": 3
+},
+"16667": {
+"name": "Coif of Elements",
+"icon": "inv_helmet_04",
+"quality": 3
+},
+"16666": {
+"name": "Vest of Elements",
+"icon": "inv_chest_chain_11",
+"quality": 3
+},
+"16668": {
+"name": "Kilt of Elements",
+"icon": "inv_pants_03",
+"quality": 3
+}
+},
+"quest": {
+"84147": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Wildheart Bracers to Deliana in Ironforge.\n\nRequirements:\n - Winterspring Blood Sample x 15\n - Wildheart Bracers\n - Money:20"
+},
+"84148": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Beaststalker's Bindings to Deliana in Ironforge.\n\nRequirements:\n - Winterspring Blood Sample x 15\n - Beaststalker's Bindings\n - Money:20"
+},
+"84149": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Magister's Bindings to Deliana in Ironforge.\n\nRequirements:\n - Winterspring Blood Sample x 15\n - Magister's Bindings\n - Money:20"
+},
+"84150": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Lightforge Bracers to Deliana in Ironforge.\n\nRequirements:\n - Winterspring Blood Sample x 15\n - Lightforge Bracers\n - Money:20"
+},
+"84151": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Winterspring Blood Samples and 20 gold and bring them along with 1 set of Devout Bracers to Deliana in Ironforge.\n\nRequirements:\n - Winterspring Blood Sample x 15\n - Devout Bracers\n - Money:20"
+},
+"84152": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Shadowcraft Bracers to Deliana in Ironforge.\n\nRequirements:\n - Winterspring Blood Sample x 15\n - Shadowcraft Bracers\n - Money:20"
+},
+"84153": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Dreadmist Bracers to Deliana in Ironforge.\n\nRequirements:\n - Winterspring Blood Sample x 15\n - Dreadmist Bracers\n - Money:20"
+},
+"84154": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Bracers of Valor to Deliana in Ironforge.\n\nRequirements:\n - Winterspring Blood Sample x 15\n - Bracers of Valor\n - Money:20"
+},
+"84155": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Wildheart Bracers to Mokvar in Orgrimmar.\n\nRequirements:\n - Silithus Venom Sample x 15\n - Wildheart Bracers\n - Money:20"
+},
+"84156": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Beaststalker's Bindings to Mokvar in Orgrimmar.\n\nRequirements:\n - Silithus Venom Sample x 15\n - Beaststalker's Bindings\n - Money:20"
+},
+"84157": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Magister's Bindings to Mokvar in Orgrimmar.\n\nRequirements:\n - Silithus Venom Sample x 15\n - Magister's Bindings\n - Money:20"
+},
+"84158": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Devout Bracers to Mokvar in Orgrimmar.\n\nRequirements:\n - Silithus Venom Sample x 15\n - Devout Bracers\n - Money:20"
+},
+"84159": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Shadowcraft Bracers to Mokvar in Orgrimmar.\n\nRequirements:\n - Silithus Venom Sample x 15\n - Shadowcraft Bracers\n - Money:20"
+},
+"84160": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Bindings of the Elements to Mokvar in Orgrimmar.\n\nRequirements:\n - Silithus Venom Sample x 15\n - Bindings of Elements\n - Money:20"
+},
+"84161": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Dreadmist Bracers to Mokvar in Orgrimmar.\n\nRequirements:\n - Silithus Venom Sample x 15\n - Dreadmist Bracers\n - Money:20"
+},
+"84162": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Bracers of Valor to Mokvar in Orgrimmar.\n\nRequirements:\n - Silithus Venom Sample x 15\n - Bracers of Valor\n - Money:20"
+},
+"84163": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Wildheart Belt and a set of Wildheart Gloves Deliana in Ironforge.\n\nRequirements:\n - Wildheart Belt\n - Wildheart Gloves"
+},
+"84164": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Beaststalker's Belt and a set of Beaststalker's Gloves to Deliana in Ironforge.\n\nRequirements:\n - Beaststalker's Belt\n - Beaststalker's Gloves"
+},
+"84165": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Magister's Belt and a set of Magister's Gloves to Deliana in Ironforge.\n\nRequirements:\n - Magister's Belt\n - Magister's Gloves"
+},
+"84166": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Lightforge Belt and a set of Lightforge Gauntlets to Deliana in Ironforge.\n\nRequirements:\n - Lightforge Belt\n - Lightforge Gauntlets"
+},
+"84167": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Devout Belt and a set of Devout Gloves to Deliana in Ironforge.\n\nRequirements:\n - Devout Belt\n - Devout Gloves"
+},
+"84168": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Shadowcraft Belt and a set of Shadowcraft Gloves to Deliana in Ironforge.\n\nRequirements:\n - Shadowcraft Belt\n - Shadowcraft Gloves"
+},
+"84169": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Dreadmist Belt and a set of Dreadmist Wraps to Deliana in Ironforge.\n\nRequirements:\n - Dreadmist Belt\n - Dreadmist Wraps"
+},
+"84170": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Belt of Valor and a set of Gauntlets of Valor to Deliana in Ironforge.\n\nRequirements:\n - Belt of Valor\n - Gauntlets of Valor"
+},
+"84171": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Wildheart Belt and a set of Wildheart Gloves to Mokvar in Orgrimmar.\n\nRequirements:\n - Wildheart Belt\n - Wildheart Gloves"
+},
+"84172": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Beaststalker's Belt and a set of Beaststalker's Gloves to Mokvar in Orgrimmar.\n\nRequirements:\n - Beaststalker's Belt\n - Beaststalker's Gloves"
+},
+"84173": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Magister's Belt and a set of Magister's Gloves to Mokvar in Orgrimmar.\n\nRequirements:\n - Magister's Belt\n - Magister's Gloves"
+},
+"84174": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Devout Belt and a set of Devout Gloves to Mokvar in Orgrimmar.\n\nRequirements:\n - Devout Belt\n - Devout Gloves"
+},
+"84175": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Shadowcraft Belt and a set of Shadowcraft Gloves to Mokvar in Orgrimmar.\n\nRequirements:\n - Shadowcraft Belt\n - Shadowcraft Gloves"
+},
+"84176": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Cord of the Elements and a set of Gauntlets of the Elements to Mokvar in Orgrimmar.\n\nRequirements:\n - Cord of Elements\n - Gauntlets of Elements"
+},
+"84177": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Dreadmist Belt and a set of Dreadmist Wraps to Mokvar in Orgrimmar.\n\nRequirements:\n - Dreadmist Belt\n - Dreadmist Wraps"
+},
+"84178": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Belt of Valor and a set of Gauntlets of Valor to Mokvar in Orgrimmar.\n\nRequirements:\n - Belt of Valor\n - Gauntlets of Valor"
+},
+"84179": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Deliana in Ironforge with a set of Wildheart Boots, a Wildheart Kilt and Wildheart Spaulders.\n\nRequirements:\n - Wildheart Boots\n - Wildheart Kilt\n - Wildheart Spaulders"
+},
+"84180": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Deliana in Ironforge with a set of Beaststalker's Boots, Beaststalker's Pants and Beaststalker's Mantle.\n\nRequirements:\n - Beaststalker's Boots\n - Beaststalker's Pants\n - Beaststalker's Mantle"
+},
+"84181": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Deliana in Ironforge with a set of Magister's Boots, Magister's Leggings and Magister's Mantle.\n\nRequirements:\n - Magister's Boots\n - Magister's Leggings\n - Magister's Mantle"
+},
+"84182": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Deliana in Ironforge with a set of Lightforge Boots, Lightforge Legplates and Lightforge Spaulders.\n\nRequirements:\n - Lightforge Boots\n - Lightforge Legplates\n - Lightforge Spaulders"
+},
+"84183": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Deliana in Ironforge with a set of Devout Sandals, Devout Skirt and Devout Mantle.\n\nRequirements:\n - Devout Sandals\n - Devout Skirt\n - Devout Mantle"
+},
+"84184": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Deliana in Ironforge with a set of Shadowcraft Boots, Shadowcraft Pants and Shadowcraft Spaulders.\n\nRequirements:\n - Shadowcraft Boots\n - Shadowcraft Pants\n - Shadowcraft Spaulders"
+},
+"84185": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Deliana in Ironforge with a set of Dreadmist Sandals, Dreadmist Leggings and Dreadmist Mantle.\n\nRequirements:\n - Dreadmist Sandals\n - Dreadmist Leggings\n - Dreadmist Mantle"
+},
+"84186": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Deliana in Ironforge with a set of Boots of Valor, Legplates of Valor and Spaulders of Valor.\n\nRequirements:\n - Boots of Valor\n - Legplates of Valor\n - Spaulders of Valor"
+},
+"84187": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Mokvar in Orgimmar with a set of Wildheart Boots, a Wildheart Kilt and Wildheart Spaulders.\n\nRequirements:\n - Wildheart Boots\n - Wildheart Kilt\n - Wildheart Spaulders"
+},
+"84188": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Mokvar in Orgimmar with a set of Beaststalker's Boots, Beaststalker's Pants and Beaststalker's Mantle.\n\nRequirements:\n - Beaststalker's Boots\n - Beaststalker's Pants\n - Beaststalker's Mantle"
+},
+"84189": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Mokvar in Orgimmar with a set of Magister's Boots, Magister's Leggings and Magister's Mantle.\n\nRequirements:\n - Magister's Boots\n - Magister's Leggings\n - Magister's Mantle"
+},
+"84190": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Mokvar in Orgimmar with a set of Devout Sandals, Devout Skirt and Devout Mantle.\n\nRequirements:\n - Devout Sandals\n - Devout Skirt\n - Devout Mantle"
+},
+"84191": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Mokvar in Orgimmar with a set of \u00a0Shadowcraft Boots, Shadowcraft Pants and Shadowcraft Spaulders.\n\nRequirements:\n - Shadowcraft Boots\n - Shadowcraft Pants\n - Shadowcraft Spaulders"
+},
+"84192": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Mokvar in Orgimmar with a set of Boots of Elements, Kilt of Elements and Pauldrons of Elements.\n\nRequirements:\n - Boots of Elements\n - Kilt of Elements\n - Pauldrons of Elements"
+},
+"84193": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Mokvar in Orgimmar with a set of Dreadmist Sandals, Dreadmist Leggings and Dreadmist Mantle.\n\nRequirements:\n - Dreadmist Sandals\n - Dreadmist Leggings\n - Dreadmist Mantle"
+},
+"84194": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Mokvar in Orgimmar with a set of Boots of Valor, Legplates of Valor and Spaulders of Valor.\n\nRequirements:\n - Boots of Valor\n - Legplates of Valor\n - Spaulders of Valor"
+},
+"84195": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Deliana your Wildheart Cowl and Wildheart Vest.\n\nRequirements:\n - Wildheart Cowl\n - Wildheart Vest"
+},
+"84196": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Deliana your Beaststalker's Cap and Beaststalker's Tunic.\n\nRequirements:\n - Beaststalker's Cap\n - Beaststalker's Tunic"
+},
+"84197": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Deliana your Magister's Crown and Magister's Robes.\n\nRequirements:\n - Magister's Crown\n - Magister's Robes"
+},
+"84198": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Deliana your Lightforge Helm and Lightforge Breastplate.\n\nRequirements:\n - Lightforge Helm\n - Lightforge Breastplate"
+},
+"84199": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Deliana your Devout Crown and Devout Robe.\n\nRequirements:\n - Devout Crown\n - Devout Robe"
+},
+"84200": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Deliana your Shadowcraft Cap and Shadowcraft Tunic.\n\nRequirements:\n - Shadowcraft Cap\n - Shadowcraft Tunic"
+},
+"84201": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Deliana your Dreadmist Mask and Dreadmist Robe.\n\nRequirements:\n - Dreadmist Mask\n - Dreadmist Robe"
+},
+"84202": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Deliana your Helm of Valor and Breastplate of Valor.\n\nRequirements:\n - Helm of Valor\n - Breastplate of Valor"
+},
+"84203": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Mokvar your Wildheart Cowl and Wildheart Vest.\n\nRequirements:\n - Wildheart Cowl\n - Wildheart Vest"
+},
+"84204": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Mokvar your Beaststalker's Cap and Beaststalker's Tunic."
+},
+"84205": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Mokvar your Magister's Crown and Magister's Robes.\n\nRequirements:\n - Magister's Crown\n - Magister's Robes"
+},
+"84206": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Mokvar your Devout Crown and Devout Robe.\n\nRequirements:\n - Devout Crown\n - Devout Robe"
+},
+"84207": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Mokvar your Shadowcraft Cap and Shadowcraft Tunic.\n\nRequirements:\n - Shadowcraft Cap\n - Shadowcraft Tunic"
+},
+"84208": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Mokvar your Coif of Elements and Vest of Elements.\n\nRequirements:\n - Coif of Elements\n - Vest of Elements"
+},
+"84209": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Mokvar your Dreadmist Mask and Dreadmist Robe.\n\nRequirements:\n - Dreadmist Mask\n - Dreadmist Robe"
+},
+"84210": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Mokvar your Helm of Valor and Breastplate of Valor.\n\nRequirements:\n - Helm of Valor\n - Breastplate of Valor"
+},
+"97411": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Silithus Venom Samples and 20 gold and bring them along with a set of Lightforge Bracers to Mokvar in Orgrimmar.\n\nRequirements:\n - Silithus Venom Sample x 15\n - Lightforge Bracers\n - Money:20"
+},
+"97412": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Lightforge Belt and a set of Lightforge Gauntlets to Mokvar in Orgrimmar.\n\nRequirements:\n - Lightforge Belt\n - Lightforge Gauntlets"
+},
+"97413": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Mokvar in Orgrimmar with a set of Lightforge Boots, Lightforge Legplates and Lightforge Spaulders.\n\nRequirements:\n - Lightforge Boots\n - Lightforge Legplates\n - Lightforge Spaulders"
+},
+"97414": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Mokvar your Lightforge Helm and Lightforge Breastplate.\n\nRequirements:\n - Lightforge Helm\n - Lightforge Breastplate"
+},
+"97447": {
+"name": "An Earnest Proposition",
+"text": "An Earnest PropositionLevel 60\nAcquire 15 Winterspring Blood Samples and 20 gold and bring them along with a set of Bindings of the Elements to Deliana in Ironforge.\n\nRequirements:\n - Winterspring Blood Sample x 15\n - Bindings of Elements\n - Money:20"
+},
+"97448": {
+"name": "Just Compensation",
+"text": "Just CompensationLevel 60\nBring a Cord of the Elements and a set of Gauntlets of the Elements to Deliana in Ironforge.\n\nRequirements:\n - Cord of Elements\n - Gauntlets of Elements"
+},
+"97449": {
+"name": "Anthion's Parting Words",
+"text": "Anthion's Parting WordsLevel 60\nReturn to Deliana in Ironforge with a set of Boots of Elements, Kilt of Elements and Pauldrons of Elements.\n\nRequirements:\n - Boots of Elements\n - Kilt of Elements\n - Pauldrons of Elements"
+},
+"97450": {
+"name": "Saving the Best for Last",
+"text": "Saving the Best for LastLevel 60\nGive Deliana your Coif of Elements and Vest of Elements.\n\nRequirements:\n - Coif of Elements\n - Vest of Elements"
+},
+"8922": {
+"name": "A Supernatural Device",
+"text": "A Supernatural Device\nBring the Sealed Blood Container to Mux Manascrambler inside Gadgetzan in Tanaris."
+},
+"8923": {
+"name": "A Supernatural Device",
+"text": "A Supernatural Device\nTake the Sealed Venom Container to Mux Manascrambler in Gadgetzan."
+},
+"8921": {
+"name": "The Ectoplasmic Distiller",
+"text": "The Ectoplasmic Distiller\nReturn to Mux Manascrambler in Gadgetzan with 1 Delicate Arcanite Converter, 4 Greater Eternal Essence, 10 Stonescale Oil, 25 Volcanic Ash and 40 gold.\n\nRequirements:\n - Delicate Arcanite Converter\n - Greater Eternal Essence x 4\n - Stonescale Oil x 10\n - Volcanic Ash x 25\n - Money:40"
+},
+"8924": {
+"name": "Hunting for Ectoplasm",
+"text": "Hunting for Ectoplasm\nUse the Ectoplasmic Distiller near incorporeal undead to collect 12 Scorched Ectoplasms in Silithus, 12 Frozen Ectoplasms in Winterspring and 12 Stable Ectoplasms in the Eastern Plaguelands. \u00a0Bring them along with the Ectoplasmic Distiller back to Mux Manascrambler in Gadgetzan.\n\nRequirements:\n - Scorched Ectoplasm x 12\n - Frozen Ectoplasm x 12\n - Stable Ectoplasm x 12"
+},
+"8925": {
+"name": "A Portable Power Source",
+"text": "A Portable Power Source\nFind Magma Lord Bokk in the Burning Steppes, obtain his Magma Core and bring it to Mux Manascrambler in Gadgetzan.\n\nRequirements:\n - Magma Core"
+},
+"8928": {
+"name": "A Shifty Merchant",
+"text": "A Shifty MerchantLevel 60\nSearch for an imp inside a cave at the entrance of Darkwhisper Gorge in southern Winterspring, purchase a Fel Elemental Rod and return to Mux Manascrambler in Gadgetzan.\n\nRequirements:\n - Fel Elemental Rod"
+},
+"8977": {
+"name": "Return to Deliana",
+"text": "Return to Deliana\nBring the Extra-Dimensional Ghost Revealer \u00a0to Deliana in Ironforge."
+},
+"8978": {
+"name": "Return to Mokvar",
+"text": "Return to Mokvar\nReturn to Mokvar in Orgrimmar with the Extra-Dimensional Ghost Revealer."
+},
+"8929": {
+"name": "In Search of Anthion",
+"text": "In Search of Anthion\nUse the Extra-Dimensional Ghost Revealer at the entrance to Stratholme and speak with the ghost of Anthion Harmon."
+},
+"8930": {
+"name": "In Search of Anthion",
+"text": "In Search of Anthion\nUse the Extra-Dimensional Ghost Revealer at the entrance to Stratholme and speak with the ghost of Anthion Harmon."
+},
+"8945": {
+"name": "Dead Man's Plea",
+"text": "Dead Man's PleaLevel 60\nGo into Stratholme and rescue Ysida Harmon from Baron Rivendare.\n\nRequirements:\n - Ysida freed"
+},
+"8946": {
+"name": "Proof of Life",
+"text": "Proof of Life\nBring Ysida's Locket to Anthion Harmon in Eastern Plaguelands."
+},
+"8947": {
+"name": "Anthion's Strange Request",
+"text": "Anthion's Strange Request\nBring 3 Dark Iron Bars, 20 Enchanted Leather, 3 Mooncloth and 4 Cured Rugged Hides to Anthion Harmon in the Eastern Plaguelands.\n\nRequirements:\n - Dark Iron Bar x 3\n - Enchanted Leather x 20\n - Mooncloth x 3\n - Cured Rugged Hide x 4"
+},
+"8948": {
+"name": "Anthion's Old Friend",
+"text": "Anthion's Old FriendLevel 60\nTake the incomplete Banner of Provocation to Falrin Treeshaper at the library in Dire Maul."
+},
+"8949": {
+"name": "Falrin's Vendetta",
+"text": "Falrin's VendettaLevel 60\nCollect 25 Ogre Warbeads from Ogres inside Dire Maul or Blackrock Spire and return to Falrin Treeshaper inside the Athenaeum in Dire Maul.\n\nRequirements:\n - Ogre Warbeads x 25"
+},
+"8950": {
+"name": "The Instigator's Enchantment",
+"text": "The Instigator's EnchantmentLevel 60\nBring the following to Falrin Treeshaper inside Dire Maul: 1 Jeering Spectre's Essence, 4 Dark Runes and 8 Large Brilliant Shards.\n\nRequirements:\n - Jeering Spectre's Essence\n - Dark Rune x 4\n - Large Brilliant Shard x 8"
+},
+"9015": {
+"name": "The Challenge",
+"text": "The ChallengeLevel 60\nTravel to the Ring of the Law in Blackrock Depths and place the Banner of Provocation in its center as you are sentenced by High Justice Grimstone. \u00a0Slay Theldren and his gladiators and return to Anthion Harmon in the Eastern Plaguelands with the first piece of Lord Valthalak's amulet.\n\nRequirements:\n - Theldren's Team Defeated\n - Top Piece of Lord Valthalak's Amulet"
+},
+"8960": {
+"name": "Bodley's Unfortunate Fate",
+"text": "Bodley's Unfortunate Fate\nTravel to Blackrock Mountain and use the Extra-Dimensional Ghost Revealer to find Bodley near Blackrock Spire."
+},
+"9032": {
+"name": "Bodley's Unfortunate Fate",
+"text": "Bodley's Unfortunate Fate\nTravel to Blackrock Mountain and use the Extra-Dimensional Ghost Revealer to find Bodley near Blackrock Spire."
+},
+"8961": {
+"name": "Three Kings of Flame",
+"text": "Three Kings of FlameLevel 60\nGather the Incendicite of Incendius, the Ember of Emberseer and the Ash of Asharell, along with a Hallowed Brazier, and return them to Bodley inside Blackrock Mountain.\n\nRequirements:\n - Incendicite of Incendius\n - Ember of Emberseer\n - Ash of Asharell\n - Hallowed Brazier"
+},
+"8962": {
+"name": "Components of Importance",
+"text": "Components of ImportanceLevel 60\nAcquire Druidical Remains and return them to Bodley inside Blackrock Mountain.\n\nRequirements:\n - Druidical Remains"
+},
+"8963": {
+"name": "Components of Importance",
+"text": "Components of ImportanceLevel 60\nAcquire a Starbreeze Village Relic and return it to Bodley inside Blackrock Mountain.\n\nRequirements:\n - Starbreeze Village Relic"
+},
+"8964": {
+"name": "Components of Importance",
+"text": "Components of ImportanceLevel 60\nRetrieve a Brilliant Sword of Zealotry and return it to Bodley inside Blackrock Mountain.\n\nRequirements:\n - Brilliant Sword of Zealotry"
+},
+"8965": {
+"name": "Components of Importance",
+"text": "Components of ImportanceLevel 60\nObtain Soul Ashes of the Banished and return them to Bodley inside Blackrock Mountain.\n\nRequirements:\n - Soul Ashes of the Banished"
+},
+"8966": {
+"name": "The Left Piece of Lord Valthalak's Amulet",
+"text": "The Left Piece of Lord Valthalak's AmuletLevel 60\nUse the Brazier of Beckoning to summon forth the spirit of Mor Grayhoof and slay him. Return to Bodley inside Blackrock Mountain with the Left Piece of Lord Valthalak's Amulet and the Brazier of Beckoning.\n\nRequirements:\n - Mor Grayhoof\n - Left Piece of Lord Valthalak's Amulet"
+},
+"8967": {
+"name": "The Left Piece of Lord Valthalak's Amulet",
+"text": "The Left Piece of Lord Valthalak's AmuletLevel 60\nUse the Brazier of Beckoning to summon forth the spirit of Isalien and slay her. Return to Bodley inside Blackrock Mountain with the Left Piece of Lord Valthalak's Amulet and the Brazier of Beckoning.\n\nRequirements:\n - Isalien\n - Left Piece of Lord Valthalak's Amulet"
+},
+"8968": {
+"name": "The Left Piece of Lord Valthalak's Amulet",
+"text": "The Left Piece of Lord Valthalak's AmuletLevel 60\nUse the Brazier of Beckoning to summon forth Jarien and Sothos and slay them. Return to Bodley inside Blackrock Mountain with the Left Piece of Lord Valthalak's Amulet and the Brazier of Beckoning.\n\nRequirements:\n - Jarien\n - Sothos\n - Left Piece of Lord Valthalak's Amulet"
+},
+"8969": {
+"name": "The Left Piece of Lord Valthalak's Amulet",
+"text": "The Left Piece of Lord Valthalak's AmuletLevel 60\nUse the Brazier of Beckoning to summon forth the spirit of Kormok and slay him. Return to Bodley inside Blackrock Mountain with the Left Piece of Lord Valthalak's Amulet and the Brazier of Beckoning.\n\nRequirements:\n - Kormok\n - Left Piece of Lord Valthalak's Amulet"
+},
+"8970": {
+"name": "I See Alcaz Island In Your Future...",
+"text": "I See Alcaz Island In Your Future...Level 60\nGather 20 Bloodkelp from the Strashaz naga and then return to Bodley inside Blackrock Mountain.\n\nRequirements:\n - Bloodkelp x 20"
+},
+"8985": {
+"name": "More Components of Importance",
+"text": "More Components of ImportanceLevel 60\nAcquire a Starbreeze Village Relic and return it to Bodley inside Blackrock Mountain.\n\nRequirements:\n - Starbreeze Village Relic"
+},
+"8986": {
+"name": "More Components of Importance",
+"text": "More Components of ImportanceLevel 60\nAcquire Druidical Remains and return them to Bodley inside Blackrock Mountain.\n\nRequirements:\n - Druidical Remains"
+},
+"8987": {
+"name": "More Components of Importance",
+"text": "More Components of ImportanceLevel 60\nRetrieve a Brilliant Sword of Zealotry and return it to Bodley inside Blackrock Mountain.\n\nRequirements:\n - Brilliant Sword of Zealotry"
+},
+"8988": {
+"name": "More Components of Importance",
+"text": "More Components of ImportanceLevel 60\nObtain Soul Ashes of the Banished and return them to Bodley inside Blackrock Mountain.\n\nRequirements:\n - Soul Ashes of the Banished"
+},
+"8989": {
+"name": "The Right Piece of Lord Valthalak's Amulet",
+"text": "The Right Piece of Lord Valthalak's AmuletLevel 60\nUse the Brazier of Beckoning to summon forth the spirit of Mor Grayhoof and slay him. Return to Bodley inside Blackrock Mountain with the recombined Lord Valthalak's Amulet and the Brazier of Beckoning.\n\nRequirements:\n - Mor Grayhoof\n - Lord Valthalak's Amulet\n - Right Piece of Lord Valthalak's Amulet"
+},
+"8990": {
+"name": "The Right Piece of Lord Valthalak's Amulet",
+"text": "The Right Piece of Lord Valthalak's AmuletLevel 60\nUse the Brazier of Beckoning to summon forth the spirit of Isalien and slay her. Return to Bodley inside Blackrock Mountain with the recombined Lord Valthalak's Amulet and the Brazier of Beckoning.\n\nRequirements:\n - Isalien\n - Lord Valthalak's Amulet\n - Right Piece of Lord Valthalak's Amulet"
+},
+"8991": {
+"name": "The Right Piece of Lord Valthalak's Amulet",
+"text": "The Right Piece of Lord Valthalak's AmuletLevel 60\nUse the Brazier of Beckoning to summon forth Jarien and Sothos and slay them. Return to Bodley inside Blackrock Mountain with the recombined Lord Valthalak's Amulet and the Brazier of Beckoning.\n\nRequirements:\n - Jarien\n - Sothos\n - Lord Valthalak's Amulet\n - Right Piece of Lord Valthalak's Amulet"
+},
+"8992": {
+"name": "The Right Piece of Lord Valthalak's Amulet",
+"text": "The Right Piece of Lord Valthalak's AmuletLevel 60\nUse the Brazier of Beckoning to summon forth the spirit of Kormok and slay him. Return to Bodley inside Blackrock Mountain with the recombined Lord Valthalak's Amulet and the Brazier of Beckoning.\n\nRequirements:\n - Kormok\n - Lord Valthalak's Amulet\n - Right Piece of Lord Valthalak's Amulet"
+},
+"8994": {
+"name": "Final Preparations",
+"text": "Final PreparationsLevel 60\nGather 40 Blackrock Bracers and acquire a Flask of Supreme Power. Return them to Bodley inside Blackrock Mountain.\n\nRequirements:\n - Blackrock Bracer x 40\n - Flask of Supreme Power"
+},
+"8995": {
+"name": "Mea Culpa, Lord Valthalak",
+"text": "Mea Culpa, Lord ValthalakLevel 60\nUse the Brazier of Beckoning to summon Lord Valthalak. Dispatch him, and use Lord Valthalak's Amulet on the corpse. Then, return Lord Valthalak's Amulet to the Spirit of Lord Valthalak.\n\nRequirements:\n - Lord Valthalak\n - Lord Valthalak's Amulet"
+},
+"8996": {
+"name": "Return to Bodley",
+"text": "Return to Bodley\nReturn to Bodley inside Blackrock Mountain and give him the Brazier of Beckoning.\n\nRequirements:\n - Brazier of Beckoning"
+},
+"8997": {
+"name": "Back to the Beginning",
+"text": "Back to the Beginning\nSpeak with Deliana at The High Seat in Ironforge."
+},
+"8998": {
+"name": "Back to the Beginning",
+"text": "Back to the Beginning\nSpeak with Mokvar at Grommash Hold in Orgrimmar's Valley of Wisdom."
+}
+},
+"npc": {
+"230319": {
+"name": "Deliana",
+"text": "Deliana\nLevel 60 Humanoid (Normal)Ironforge",
+"map": {
+"zone": 1537,
+"coords": {
+"0": [
+[
+42.4,
+52
+],
+[
+43.2,
+52.6
+],
+[
+43.4,
+51.4
+],
+[
+43.4,
+52.4
+],
+[
+43.5,
+50.7
+],
+[
+43.5,
+52.4
+],
+[
+43.5,
+52.5
+]
+]
+}
+}
+},
+"230317": {
+"name": "Mokvar",
+"text": "Mokvar\nLevel 60 Humanoid (Normal)Orgrimmar",
+"map": {
+"zone": 1637,
+"coords": {
+"0": [
+[
+33.3,
+36.1
+],
+[
+34.4,
+37.4
+],
+[
+34.4,
+37.6
+],
+[
+34.6,
+37.4
+],
+[
+34.6,
+38.6
+],
+[
+34.8,
+38
+],
+[
+35.7,
+37.6
+]
+]
+}
+}
+},
+"16014": {
+"name": "Mux Manascrambler",
+"text": "Mux Manascrambler\nLevel 60 Humanoid (Normal)Gadgetzan",
+"map": {
+"zone": 440,
+"coords": {
+"0": [
+[
+52.4,
+27.2
+]
+]
+}
+}
+},
+"16016": {
+"name": "Anthion Harmon",
+"text": "Anthion Harmon\nLevel 60 Humanoid (Normal)",
+"map": {
+"zone": 139,
+"coords": {
+"0": [
+[
+26,
+11.4
+],
+[
+26,
+11.6
+]
+]
+}
+}
+},
+"16031": {
+"name": "Ysida Harmon",
+"text": "Ysida Harmon\nLevel 60 Humanoid (Normal)Argent Dawn",
+"map": {
+"zone": 2017,
+"coords": {}
+}
+},
+"16032": {
+"name": "Falrin Treeshaper",
+"text": "Falrin Treeshaper\nLevel 60 Humanoid (Normal)Shen'dralar",
+"map": {
+"zone": 2557,
+"coords": {}
+}
+},
+"16033": {
+"name": "Bodley",
+"text": "Bodley\nLevel 60 Humanoid (Normal)",
+"map": {
+"zone": 46,
+"coords": {
+"0": [
+[
+32.2,
+25.4
+],
+[
+32.2,
+25.6
+]
+]
+}
+}
+},
+"16073": {
+"name": "Spirit of Lord Valthalak",
+"text": "Spirit of Lord Valthalak\nLevel 63 Humanoid (Elite)",
+"map": {
+"zone": 1583,
+"coords": {
+"0": [
+[
+0,
+0
+]
+]
+}
+}
+},
+"16043": {
+"name": "Magma Lord Bokk",
+"text": "Magma Lord Bokk\nLevel 60 Elemental (Normal)Elemental",
+"map": {
+"zone": 46,
+"coords": {
+"0": [
+[
+35.4,
+57.2
+],
+[
+35.4,
+58.2
+],
+[
+35.6,
+57.4
+],
+[
+35.6,
+57.6
+],
+[
+35.8,
+58.6
+],
+[
+36,
+55.8
+],
+[
+36.6,
+55.2
+],
+[
+36.7,
+56.5
+],
+[
+36.7,
+58.2
+],
+[
+36.8,
+56.2
+]
+]
+}
+}
+},
+"16015": {
+"name": "Vi'el",
+"text": "Vi'el\nExotic Reagent MerchantLevel 60 Humanoid (Normal)",
+"map": {
+"zone": 618,
+"coords": {
+"0": [
+[
+58.8,
+78.4
+]
+]
+}
+}
+},
+"10440": {
+"name": "Baron Rivendare",
+"text": "Baron Rivendare\nLevel 62 Undead (Elite)",
+"map": {
+"zone": 2017,
+"coords": {}
+}
+},
+"16059": {
+"name": "Theldren",
+"text": "Theldren\nLevel 60 Humanoid (Elite)",
+"map": {
+"zone": 1584,
+"coords": {}
+}
+},
+"16042": {
+"name": "Lord Valthalak",
+"text": "Lord Valthalak\nLevel ?? Humanoid (Boss)",
+"map": {
+"zone": 1583,
+"coords": {
+"0": [
+[
+0,
+0
+]
+]
+}
+}
+},
+"270451": {
+"name": "Executor Asharell",
+"text": "Executor Asharell\nLevel 62 Humanoid (Elite)",
+"map": {
+"zone": 46,
+"coords": {
+"0": [
+[
+72.2,
+68.2
+],
+[
+72.2,
+68.8
+],
+[
+72.5,
+69
+],
+[
+72.6,
+68.4
+]
+]
+}
+}
+},
+"9017": {
+"name": "Lord Incendius",
+"text": "Lord Incendius\nLevel 55 Elemental (Elite)",
+"map": {
+"zone": 1584,
+"coords": {}
+}
+},
+"9816": {
+"name": "Pyroguard Emberseer",
+"text": "Pyroguard Emberseer\nLevel ?? Elemental (Boss)",
+"map": {
+"zone": 1583,
+"coords": {
+"0": [
+[
+0,
+0
+]
+]
+}
+}
+},
+"16080": {
+"name": "Mor Grayhoof",
+"text": "Mor Grayhoof\nLevel 60 Humanoid (Elite)",
+"map": {
+"zone": 1583,
+"coords": {
+"0": [
+[
+0,
+0
+]
+]
+}
+}
+},
+"16097": {
+"name": "Isalien",
+"text": "Isalien\nLevel ?? Humanoid (Elite)",
+"map": {
+"zone": 2557,
+"coords": {}
+}
+},
+"16101": {
+"name": "Jarien",
+"text": "Jarien\nLevel ?? Undead (Elite)",
+"map": {
+"zone": 2017,
+"coords": {}
+}
+},
+"16102": {
+"name": "Sothos",
+"text": "Sothos\nLevel ?? Undead (Elite)",
+"map": {
+"zone": 2017,
+"coords": {}
+}
+},
+"16118": {
+"name": "Kormok",
+"text": "Kormok\nLevel 60 Humanoid (Elite)",
+"map": {
+"zone": 2057,
+"coords": {}
+}
+}
+}
+}
